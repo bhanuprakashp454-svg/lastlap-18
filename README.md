@@ -1,19 +1,22 @@
 # LastLap
 
-LastLap is a simple, modern study productivity app that helps students organise tasks, manage study sessions, track progress, and stay focused with a built-in Pomodoro timer.
+LastLap is an engineering previous-question-paper analyzer. Add searchable PDF papers or paste extracted paper text to identify recurring and similar questions across exam years.
 
-## Features
+## Current features
 
-- Add study tasks and organise them by subject.
-- Mark tasks complete or remove them.
-- Track planned and completed tasks.
-- Use a 25-minute focus timer and a 5-minute break timer.
-- Save tasks locally in the browser with localStorage.
+- Extract text from searchable PDF question papers in the browser.
+- Paste question-paper text when PDF extraction is unavailable.
+- Group similar question wording and show how many uploaded papers contain each group.
+- Filter recurring questions and export an analysis CSV.
+- Keep the paper library in browser local storage.
 
-## Run locally
+## Important limitations
 
-Open `index.html` in a modern web browser. No build tools or backend are required.
+- Similarity grouping is a text-based heuristic, not an AI model and not a prediction of future exam questions.
+- Scanned image-only PDFs need OCR; OCR is not included.
+- Question extraction works best when questions are clearly numbered.
+- Data stays in the current browser and is not synced across devices.
 
-## Privacy
+## Run
 
-Tasks are stored in the current browser on the current device. This prototype does not include accounts, cloud sync, or a backend.
+Open `index.html` in a modern browser. PDF reading loads PDF.js from a CDN, so an internet connection is needed for PDF uploads. Pasted text analysis works without the PDF library.
